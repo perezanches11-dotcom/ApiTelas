@@ -1,0 +1,275 @@
+/* ========================= */
+/* macOS Monterey Style CSS */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
+    background: linear-gradient(135deg,#89f7fe,#66a6ff,#c3cfe2);
+    min-height:100vh;
+    padding:30px;
+    color:#1d1d1f;
+}
+
+/* TITULO */
+
+h1{
+    text-align:center;
+    font-size:48px;
+    font-weight:700;
+    color:white;
+    margin-bottom:35px;
+    text-shadow:0 4px 15px rgba(0,0,0,.2);
+}
+
+h2,h3{
+    color:#1d1d1f;
+    margin-bottom:15px;
+}
+
+/* CONTENEDORES */
+
+section,
+form,
+.contenedor{
+    background:rgba(255,255,255,0.28);
+    backdrop-filter:blur(25px);
+    border:1px solid rgba(255,255,255,0.4);
+    border-radius:30px;
+    padding:30px;
+    margin-bottom:30px;
+    box-shadow:
+        0 8px 32px rgba(31,38,135,0.20),
+        inset 0 1px 1px rgba(255,255,255,.4);
+    transition:.4s;
+}
+
+section:hover,
+form:hover,
+.contenedor:hover{
+    transform:translateY(-5px);
+    box-shadow:
+        0 15px 40px rgba(31,38,135,0.25);
+}
+
+/* INPUTS */
+
+input{
+    width:250px;
+    padding:15px;
+    margin:8px;
+    border:none;
+    border-radius:18px;
+    background:rgba(255,255,255,.7);
+    box-shadow:inset 0 3px 8px rgba(0,0,0,.08);
+    font-size:15px;
+    transition:.3s;
+}
+
+input:focus{
+    outline:none;
+    background:white;
+    transform:scale(1.02);
+    box-shadow:
+        0 0 0 4px rgba(0,122,255,.3);
+}
+
+/* BOTONES */
+
+button{
+    border:none;
+    padding:14px 28px;
+    border-radius:50px;
+    color:white;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+    margin:8px;
+    background:linear-gradient(135deg,#007AFF,#5AC8FA);
+}
+
+button:hover{
+    transform:translateY(-3px) scale(1.03);
+    box-shadow:0 10px 25px rgba(0,122,255,.35);
+}
+
+/* AGREGAR */
+
+.btn-agregar{
+    background:linear-gradient(135deg,#34C759,#30D158);
+}
+
+.btn-agregar:hover{
+    box-shadow:0 10px 25px rgba(52,199,89,.4);
+}
+
+/* ELIMINAR */
+
+.btn-eliminar{
+    background:linear-gradient(135deg,#FF3B30,#FF6B6B);
+}
+
+.btn-eliminar:hover{
+    box-shadow:0 10px 25px rgba(255,59,48,.4);
+}
+
+/* PDF */
+
+.btn-pdf{
+    background:linear-gradient(135deg,#AF52DE,#BF5AF2);
+}
+
+.btn-pdf:hover{
+    box-shadow:0 10px 25px rgba(175,82,222,.4);
+}
+
+/* TABLA */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    overflow:hidden;
+    border-radius:25px;
+    background:rgba(255,255,255,.35);
+    backdrop-filter:blur(20px);
+    box-shadow:0 8px 25px rgba(0,0,0,.15);
+}
+
+/* CABECERA */
+
+thead{
+    background:linear-gradient(135deg,#007AFF,#5AC8FA);
+    color:white;
+}
+
+th{
+    padding:20px;
+    font-size:16px;
+    font-weight:600;
+}
+
+td{
+    padding:18px;
+    text-align:center;
+    border-bottom:1px solid rgba(255,255,255,.4);
+}
+
+tbody tr{
+    transition:.3s;
+}
+
+tbody tr:hover{
+    background:rgba(255,255,255,.45);
+    transform:scale(1.01);
+}
+
+/* BUSQUEDA */
+
+.busqueda{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+/* RESULTADO */
+
+#resultadoBusqueda{
+    background:rgba(255,255,255,.35);
+    backdrop-filter:blur(20px);
+    border-left:8px solid #007AFF;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,.15);
+}
+
+/* HEADER TIENDA */
+
+.header-tienda{
+    background:linear-gradient(
+        135deg,
+        #007AFF,
+        #5AC8FA,
+        #BF5AF2
+    );
+    color:white;
+    padding:45px;
+    border-radius:35px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+}
+
+.header-tienda h1{
+    margin-bottom:15px;
+}
+
+.header-tienda p{
+    font-size:20px;
+    opacity:.95;
+}
+
+/* CARDS */
+
+.card{
+    background:rgba(255,255,255,.3);
+    backdrop-filter:blur(20px);
+    border-radius:30px;
+    border:1px solid rgba(255,255,255,.4);
+    padding:30px;
+    box-shadow:0 8px 25px rgba(0,0,0,.12);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(0,0,0,.18);
+}
+
+.card h4{
+    color:#007AFF;
+    font-size:24px;
+    margin-bottom:20px;
+}
+
+/* SCROLL */
+
+::-webkit-scrollbar{
+    width:12px;
+}
+
+::-webkit-scrollbar-track{
+    background:rgba(255,255,255,.2);
+}
+
+::-webkit-scrollbar-thumb{
+    background:linear-gradient(#007AFF,#BF5AF2);
+    border-radius:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    body{
+        padding:15px;
+    }
+
+    h1{
+        font-size:34px;
+    }
+
+    input{
+        width:100%;
+    }
+
+    table{
+        font-size:13px;
+    }
+
+}
